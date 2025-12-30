@@ -1,0 +1,80 @@
+html {
+    background-color: transparent;
+}
+
+body {
+    margin: 0;
+    border: 0;
+    padding: 32px;
+    background-color: transparent;
+    color: white;
+    font-family: "Gnuolane", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+div.score_header {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+span.score_header_start, span.score_header_end {
+    display: inline-block;
+    vertical-align: middle;
+    width: 64px;
+    height: calc(2lh + 32px);
+    margin-top: calc(0.7lh + 12px);
+}
+
+span.score_header_start {
+    background: linear-gradient(90deg, #00000000, #000000ad);
+}
+
+span.score_header_end {
+    background: linear-gradient(270deg, #00000000, #000000ad);
+}
+
+table.score_header_table {
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 900px;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    border-spacing: 0;
+}
+
+table.score_header_table th {
+    margin: 0;
+    border: 0;
+    padding: 6px;
+    background-color: #000000ad;
+    font-weight: normal;
+    font-size: 0.7em;
+}
+
+table.score_header_table th.empty {
+    background-color: transparent;
+}
+
+table.score_header_table td.team_name {
+    width: 135px;
+    text-align: right;
+}
+
+table.score_header_table td {
+    min-width: 14px;
+    margin: 0;
+    border: 0;
+    padding: 8px;
+    text-align: center;
+    background-color: #000000ad;
+}
+
+@font-face {
+    font-family: "Gnuolane";
+    src: url("Gnuolane Rg.otf");
+}

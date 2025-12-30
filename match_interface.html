@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>OGAT League Interface</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="score_header">
+            <span class="score_header_start"></span><table class="score_header_table">
+                <thead>
+                        <tr>
+                            <th class="empty"></th>
+                            <th class="empty"></th>
+                            <th colspan="2">TDM</th>
+                            <th colspan="2">DE</th>
+                            <th colspan="2">CTF</th>
+                            <th>MB</th>
+                        </tr>
+                </thead>
+                <tbody>
+                    <tr id="team_1_row">
+                        <td id="team_1_name" class="team_name">Team 1</td>
+                        <td>0</td>
+                        <td class="point_indicator">●</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                    </tr>
+                    <tr id="team_2_row">
+                        <td id="team_2_name" class="team_name">Team 2</td>
+                        <td>0</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                        <td class="point_indicator">-</td>
+                    </tr>
+                </tbody>
+            </table><span class="score_header_end"></span>
+        </div>
+        <!-- I guess the script has to be loaded last because of it makes assumptions about the elements being loaded -->
+        <script src="script.js" defer></script>
+    </body>
+</html>
