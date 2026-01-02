@@ -60,11 +60,6 @@ table.score_header_table th.empty {
     background-color: transparent;
 }
 
-table.score_header_table td.team_name {
-    width: 135px;
-    text-align: right;
-}
-
 table.score_header_table td {
     min-width: 14px;
     margin: 0;
@@ -72,6 +67,15 @@ table.score_header_table td {
     padding: 8px;
     text-align: center;
     background-color: #000000ad;
+}
+
+table.score_header_table td.team_name {
+    width: 135px;
+    text-align: right;
+}
+
+table.score_header_table td.team_score {
+    background-color: #1d1d1dad;
 }
 
 @font-face {
