@@ -429,6 +429,9 @@ function renderFrame() {
   // First apply fs-if (visibility), then template bindings (text/attrs)
   applyIfBindings(view);
   applyTemplateBindings(view);
+
+  // Apply custom OGAT League logic
+  updatePointIndicators(view);
 }
 
 // -----------------------------------------------------------------------------
@@ -448,6 +451,16 @@ async function pollLoop() {
 function animationLoop() {
   renderFrame();
   requestAnimationFrame(animationLoop);
+}
+
+// Custom OGAT League modifications
+function updatePointIndicators(view) {
+  for (var setIndex = 0; setIndex < 7; setIndex++) {
+    var setField = view.fields_xy[setIndex + 1];
+
+    document.getElementById("point_indicator_x_" + (setIndex + 1)).innerHTML = setField.x > 0 ? "●" : "-";
+    document.getElementById("point_indicator_y_" + (setIndex + 1)).innerHTML = setField.y > 0 ? "●" : "-";
+  }
 }
 
 // -----------------------------------------------------------------------------
