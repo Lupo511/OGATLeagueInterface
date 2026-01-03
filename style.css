@@ -1,11 +1,14 @@
 html {
+    height: 100%;
     background-color: transparent;
 }
 
 body {
+    box-sizing: border-box;
     margin: 0;
     border: 0;
     padding: 32px;
+    height: 100%;
     background-color: transparent;
     color: white;
     font-family: "Gnuolane", sans-serif;
@@ -14,6 +17,41 @@ body {
     font-style: normal;
     font-variation-settings:
         "wdth" 100;
+}
+
+div.flex_center {
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+div.teams {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+div.team_names {
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 2em;
+}
+
+span.team_x_name, span.team_y_name {
+    display: inline-block;
+    width: 400px;
+    padding: 16px;
+}
+
+span.team_x_name {
+    margin-right: 16px;
+    text-align: right;
+    background: radial-gradient(circle at 100% 100%, #525252a0, #000000a0),
+        radial-gradient(circle at 0% 100%, #0e94c9f1, #00000000);
+}
+
+span.team_y_name {
+    background: radial-gradient(circle at 0% 100%, #525252a0, #000000a0),
+        radial-gradient(circle at 100% 100%, #000000e8, #00000000);
 }
 
 div.score_header {

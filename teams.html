@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>OGAT League Interface</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    </head>
+    <body>
+        <div class="flex_center">
+            <div class="teams">
+                <div class="team_names">
+                    <span class="team_x_name">{{team_x.title}}</span><span class="team_y_name">{{team_y.title}}</span>
+                </div>
+            </div>
+        </div>
+        <!-- I guess the script has to be loaded last because of it makes assumptions about the elements being loaded -->
+        <script src="script.js" defer></script>
+    </body>
+</html>
