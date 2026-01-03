@@ -34,7 +34,9 @@ div.team_names {
     margin-bottom: 16px;
     border-radius: 16px;
     overflow: hidden;
+    font-family: "Next Art", sans-serif;
     font-size: 2em;
+    font-weight: 600;
 }
 
 span.team_x_name, span.team_y_name {
@@ -145,4 +147,22 @@ table.score_header_table td.team_score {
 @font-face {
     font-family: "Gnuolane";
     src: url("Gnuolane Rg.otf");
+}
+
+@font-face {
+    font-family: "Next Art";
+    font-weight: 200;
+    src: url("NEXT ART_Light.otf");
+}
+
+@font-face {
+    font-family: "Next Art";
+    font-weight: 600;
+    src: url("NEXT ART_SemiBold.otf");
+}
+
+@font-face {
+    font-family: "Next Art";
+    font-weight: 800;
+    src: url("NEXT ART_Bold.otf");
 }
