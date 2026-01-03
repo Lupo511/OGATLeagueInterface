@@ -31,6 +31,7 @@ div.teams {
 }
 
 div.team_names {
+    margin-bottom: 16px;
     border-radius: 16px;
     overflow: hidden;
     font-size: 2em;
@@ -38,8 +39,8 @@ div.team_names {
 
 span.team_x_name, span.team_y_name {
     display: inline-block;
-    width: 400px;
     padding: 16px;
+    width: 400px;
 }
 
 span.team_x_name {
@@ -50,6 +51,31 @@ span.team_x_name {
 }
 
 span.team_y_name {
+    background: radial-gradient(circle at 0% 100%, #525252a0, #000000a0),
+        radial-gradient(circle at 100% 100%, #000000e8, #00000000);
+}
+
+div.team_members {
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 1.5em;
+}
+
+div.team_x_members_list, div.team_y_members_list {
+    display: inline-block;
+    padding: 16px;
+    width: 400px;
+    height: 400px;
+}
+
+div.team_x_members_list {
+    margin-right: 16px;
+    text-align: right;
+    background: radial-gradient(circle at 100% 100%, #525252a0, #000000a0),
+        radial-gradient(circle at 0% 100%, #0e94c9f1, #00000000);
+}
+
+div.team_y_members_list {
     background: radial-gradient(circle at 0% 100%, #525252a0, #000000a0),
         radial-gradient(circle at 100% 100%, #000000e8, #00000000);
 }
