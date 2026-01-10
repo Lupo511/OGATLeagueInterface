@@ -455,12 +455,21 @@ function animationLoop() {
 
 // Custom OGAT League modifications
 function updatePointIndicators(view) {
+  var teamScoreX = 0;
+  var teamScoreY = 0;
+
   for (var setIndex = 0; setIndex < 7; setIndex++) {
     var setField = view.fields_xy[setIndex + 1];
+
+    teamScoreX += setField.x;
+    teamScoreY += setField.y;
 
     document.getElementById("point_indicator_x_" + (setIndex + 1)).innerHTML = setField.x > 0 ? "●" : "-";
     document.getElementById("point_indicator_y_" + (setIndex + 1)).innerHTML = setField.y > 0 ? "●" : "-";
   }
+
+  document.getElementById("team_score_x").innerHTML = teamScoreX.toString();
+  document.getElementById("team_score_y").innerHTML = teamScoreY.toString();
 }
 
 // -----------------------------------------------------------------------------
