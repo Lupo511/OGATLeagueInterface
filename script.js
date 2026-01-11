@@ -9,7 +9,7 @@ function mmss(ms) {
 }
 
 async function fetchState() {
-  const res = await fetch("/plugin.json", { cache: "no-store" });
+  const res = await fetch("../plugin.json", { cache: "no-store" });
   if (!res.ok) throw new Error("fetch failed");
   return await res.json();
 }
